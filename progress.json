@@ -38,7 +38,9 @@
     "F3": true,
     "F4": true,
     "F9": true,
-    "F10": true
+    "F10": true,
+    "F11": true,
+    "F13": true
   },
-  "updatedAt": 1797846102799
+  "updatedAt": 1797865066132
 }
